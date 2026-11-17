@@ -66,33 +66,43 @@ problems:
     done_on: 2026-11-13
   koko-eating-bananas:
     done_on: 2026-11-13
-last_new_on: 2026-11-13
+  find-minimum-in-rotated-sorted-array:
+    done_on: 2026-11-17
+  search-in-rotated-sorted-array:
+    done_on: 2026-11-17
+  reorder-list:
+    done_on: 2026-11-17
+  remove-nth-node-from-end-of-list:
+    done_on: 2026-11-17
+  add-two-numbers:
+    done_on: 2026-11-17
+last_new_on: 2026-11-17
 next_forced_pool: medium_hard
 session:
-  date: 2026-11-13
+  date: 2026-11-17
   slots:
     A:
-      slug: daily-temperatures
+      slug: search-in-rotated-sorted-array
       kind: new
       forced: false
       grade: good
     B:
-      slug: car-fleet
+      slug: find-minimum-in-rotated-sorted-array
       kind: new
       forced: false
-      grade: good
-    C:
-      slug: largest-rectangle-in-histogram
-      kind: new
-      forced: false
-      grade: again
+      grade: easy
     E:
-      slug: search-a-2d-matrix
+      slug: reorder-list
       kind: new
       forced: false
       grade: easy
     F:
-      slug: koko-eating-bananas
+      slug: remove-nth-node-from-end-of-list
+      kind: new
+      forced: false
+      grade: easy
+    H:
+      slug: add-two-numbers
       kind: new
       forced: false
       grade: easy
