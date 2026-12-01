@@ -8,7 +8,7 @@
 # @return {String}
 def longest_palindrome(s)
   res = ''
-  (0..s.length-1).each do |i|
+  (0..s.length - 1).each do |i|
     l = i
     r = i
     while l >= 0 && r < s.length && s[l] == s[r]
@@ -28,6 +28,6 @@ def longest_palindrome(s)
 end
 
 if __FILE__ == $PROGRAM_NAME
-s = "babad"
-p longest_palindrome(s)
+  s = 'babad'
+  p longest_palindrome(s)
 end
