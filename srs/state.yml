@@ -1044,6 +1044,15 @@ problems:
       grade: easy
     last_reviewed: 2026-12-01
     next_review: 2026-12-02
+  palindromic-substrings:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-01
+      grade: easy
+    last_reviewed: 2026-12-01
+    next_review: 2026-12-02
 last_new_on: 2026-12-01
 next_forced_pool: easy
 session:
@@ -1071,6 +1080,11 @@ session:
       grade: easy
     E:
       slug: longest-palindromic-substring
+      kind: new
+      forced: false
+      grade: easy
+    F:
+      slug: palindromic-substrings
       kind: new
       forced: false
       grade: easy
