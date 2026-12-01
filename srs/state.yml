@@ -320,11 +320,11 @@ problems:
     - date: 2026-11-22
       grade: good
   reverse-linked-list:
-    reps: 4
-    ease: 2.8
-    interval: 45
-    last_reviewed: 2026-11-05
-    next_review: 2026-12-20
+    reps: 5
+    ease: 2.9
+    interval: 131
+    last_reviewed: 2026-12-01
+    next_review: 2027-04-11
     history:
     - date: 2026-04-08
       grade: seed
@@ -333,6 +333,8 @@ problems:
     - date: 2026-10-21
       grade: easy
     - date: 2026-11-05
+      grade: easy
+    - date: 2026-12-01
       grade: easy
   merge-two-sorted-lists:
     reps: 4
@@ -938,9 +940,9 @@ problems:
     last_reviewed: 2026-11-27
     next_review: 2027-01-11
   min-cost-climbing-stairs:
-    reps: 3
-    ease: 2.7
-    interval: 16
+    reps: 4
+    ease: 2.8
+    interval: 45
     history:
     - date: 2026-11-24
       grade: easy
@@ -948,8 +950,10 @@ problems:
       grade: good
     - date: 2026-11-27
       grade: easy
-    last_reviewed: 2026-11-27
-    next_review: 2026-12-13
+    - date: 2026-12-01
+      grade: easy
+    last_reviewed: 2026-12-01
+    next_review: 2027-01-15
   letter-combinations-of-a-phone-number:
     reps: 1
     ease: 2.5
@@ -1013,13 +1017,22 @@ problems:
       grade: easy
     last_reviewed: 2026-11-27
     next_review: 2026-11-28
-last_new_on: 2026-11-27
+  evaluate-reverse-polish-notation:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-01
+      grade: easy
+    last_reviewed: 2026-12-01
+    next_review: 2026-12-02
+last_new_on: 2026-12-01
 next_forced_pool: easy
 session:
-  date: 2026-11-27
+  date: 2026-12-01
   slots:
     B:
-      slug: max-area-of-island
+      slug: evaluate-reverse-polish-notation
       kind: new
       forced: true
       grade: easy
@@ -1029,7 +1042,7 @@ session:
       forced: false
       grade: easy
     C:
-      slug: climbing-stairs
+      slug: reverse-linked-list
       kind: early
       forced: false
       grade: easy
