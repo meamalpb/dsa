@@ -1026,6 +1026,15 @@ problems:
       grade: easy
     last_reviewed: 2026-12-01
     next_review: 2026-12-02
+  pacific-atlantic-water-flow:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-01
+      grade: easy
+    last_reviewed: 2026-12-01
+    next_review: 2026-12-02
 last_new_on: 2026-12-01
 next_forced_pool: easy
 session:
@@ -1044,5 +1053,10 @@ session:
     C:
       slug: reverse-linked-list
       kind: early
+      forced: false
+      grade: easy
+    D:
+      slug: pacific-atlantic-water-flow
+      kind: new
       forced: false
       grade: easy
