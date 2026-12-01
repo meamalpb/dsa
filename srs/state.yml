@@ -1062,6 +1062,15 @@ problems:
       grade: good
     last_reviewed: 2026-12-01
     next_review: 2026-12-02
+  coin-change:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-01
+      grade: good
+    last_reviewed: 2026-12-01
+    next_review: 2026-12-02
 last_new_on: 2026-12-01
 next_forced_pool: easy
 session:
@@ -1099,6 +1108,11 @@ session:
       grade: easy
     G:
       slug: decode-ways
+      kind: new
+      forced: false
+      grade: good
+    H:
+      slug: coin-change
       kind: new
       forced: false
       grade: good
