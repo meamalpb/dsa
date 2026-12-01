@@ -1071,6 +1071,15 @@ problems:
       grade: good
     last_reviewed: 2026-12-01
     next_review: 2026-12-02
+  maximum-product-subarray:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-01
+      grade: easy
+    last_reviewed: 2026-12-01
+    next_review: 2026-12-02
 last_new_on: 2026-12-01
 next_forced_pool: easy
 session:
@@ -1116,3 +1125,8 @@ session:
       kind: new
       forced: false
       grade: good
+    I:
+      slug: maximum-product-subarray
+      kind: new
+      forced: false
+      grade: easy
