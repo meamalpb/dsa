@@ -255,15 +255,17 @@ problems:
     - date: 2026-11-20
       grade: easy
   daily-temperatures:
-    reps: 2
-    ease: 2.6
-    interval: 6
-    last_reviewed: 2026-10-21
-    next_review: 2026-10-27
+    reps: 3
+    ease: 2.7
+    interval: 16
+    last_reviewed: 2026-12-02
+    next_review: 2026-12-18
     history:
     - date: 2026-07-20
       grade: seed
     - date: 2026-10-21
+      grade: easy
+    - date: 2026-12-02
       grade: easy
   binary-search:
     reps: 5
@@ -1098,6 +1100,15 @@ problems:
       grade: easy
     last_reviewed: 2026-12-02
     next_review: 2026-12-03
+  number-of-1-bits:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-02
+      grade: easy
+    last_reviewed: 2026-12-02
+    next_review: 2026-12-03
 last_new_on: 2026-12-02
 next_forced_pool: medium_hard
 session:
@@ -1112,9 +1123,9 @@ session:
       slug: daily-temperatures
       kind: review
       forced: false
-      grade:
+      grade: easy
     C:
       slug: number-of-1-bits
       kind: new
       forced: false
-      grade:
+      grade: easy
