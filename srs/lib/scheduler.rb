@@ -207,7 +207,7 @@ module Srs
     def next_new(pool, difficulty = nil, topic = nil)
       @problems.select do |slug, p|
         (difficulty.nil? || p['difficulty'] == difficulty) && (topic.nil? || p['topic'] == topic) && eligible_new?(slug, p,
-                                                                            pool)
+                                                                                                                   pool)
       end.min_by { |_, p| p['order'] }&.first
     end
 

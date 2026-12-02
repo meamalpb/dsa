@@ -1109,6 +1109,15 @@ problems:
       grade: easy
     last_reviewed: 2026-12-02
     next_review: 2026-12-03
+  longest-increasing-subsequence:
+    reps: 1
+    ease: 2.6
+    interval: 1
+    history:
+    - date: 2026-12-02
+      grade: easy
+    last_reviewed: 2026-12-02
+    next_review: 2026-12-03
 last_new_on: 2026-12-02
 next_forced_pool: medium_hard
 session:
@@ -1126,6 +1135,11 @@ session:
       grade: easy
     C:
       slug: number-of-1-bits
+      kind: new
+      forced: false
+      grade: easy
+    D:
+      slug: longest-increasing-subsequence
       kind: new
       forced: false
       grade: easy

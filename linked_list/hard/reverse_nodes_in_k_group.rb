@@ -25,7 +25,7 @@ def reverse_k_group(head, k)
   while fast
     fast = fast.next
     i += 1
-    next unless i % k == 0
+    next unless (i % k).zero?
 
     l_node = reverse_list(slow, fast)
     tail.next = l_node

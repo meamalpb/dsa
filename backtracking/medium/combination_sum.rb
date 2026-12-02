@@ -11,7 +11,7 @@ def combination_sum(candidates, target)
   @c = candidates
   def dfs(i, subset, total)
     if @target == total
-      @r.append(subset.clone) 
+      @r.append(subset.clone)
       return
     end
 

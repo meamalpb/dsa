@@ -28,8 +28,8 @@ def least_interval(tasks, n)
 end
 
 if __FILE__ == $PROGRAM_NAME
-tasks = ["A","A","A","B","B","B"]
- n = 2
-p least_interval(tasks, n)
+  tasks = %w[A A A B B B]
+  n = 2
+  p least_interval(tasks, n)
 
 end

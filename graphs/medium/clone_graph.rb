@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 # Definition for a Node.
 # class Node
 #     attr_accessor :val, :neighbors
