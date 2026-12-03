@@ -1093,6 +1093,15 @@ problems:
       grade: good
     last_reviewed: 2026-12-03
     next_review: 2026-12-04
+  subsets-ii:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-03
+      grade: good
+    last_reviewed: 2026-12-03
+    next_review: 2026-12-04
 last_new_on: 2026-12-03
 next_forced_pool: easy
 session:
@@ -1115,6 +1124,11 @@ session:
       grade: easy
     D:
       slug: design-twitter
+      kind: new
+      forced: false
+      grade: good
+    E:
+      slug: subsets-ii
       kind: new
       forced: false
       grade: good
