@@ -1084,6 +1084,15 @@ problems:
       grade: hard
     last_reviewed: 2026-12-03
     next_review: 2026-12-04
+  design-twitter:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-03
+      grade: good
+    last_reviewed: 2026-12-03
+    next_review: 2026-12-04
 last_new_on: 2026-12-03
 next_forced_pool: easy
 session:
@@ -1104,3 +1113,8 @@ session:
       kind: review
       forced: false
       grade: easy
+    D:
+      slug: design-twitter
+      kind: new
+      forced: false
+      grade: good
