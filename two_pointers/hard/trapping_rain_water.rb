@@ -7,22 +7,20 @@
 # @param {Integer[]} height
 # @return {Integer}
 def trap(height)
-  return 0 if height.empty?
-
   l = 0
   res = 0
   r = height.length - 1
-  left_max = height[l]
-  right_max = height[r]
+  lmax = height[l]
+  rmax = height[r]
   while l < r
-    if left_max < right_max
+    if lmax < rmax
       l += 1
-      left_max = [left_max, height[l]].max
-      res += left_max - height[l]
+      lmax = [lmax, height[l]].max
+      res += lmax - height[l]
     else
       r -= 1
-      right_max = [right_max, height[r]].max
-      res += right_max - height[r]
+      rmax = [rmax, height[r]].max
+      res += rmax - height[r]
     end
   end
   res

@@ -32,12 +32,13 @@ def pacific_atlantic(heights)
     dfs.call(r, 0, pac, heights[r][0])
     dfs.call(r, col - 1, atl, heights[r][col - 1])
   end
+  # rubocop:disable Style/CombinableLoops
   (0...row).each do |r|
     (0...col).each do |c|
       res << [r, c] if pac.include?([r, c]) && atl.include?([r, c])
     end
   end
-
+  # rubocop:enable Style/CombinableLoops
   res
 end
 

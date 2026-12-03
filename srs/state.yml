@@ -511,17 +511,6 @@ problems:
       grade: easy
     last_reviewed: 2026-11-22
     next_review: 2027-02-11
-  trapping-rain-water:
-    reps: 0
-    ease: 1.96
-    interval: 1
-    history:
-    - date: 2026-09-29
-      grade: good
-    - date: 2026-11-14
-      grade: again
-    last_reviewed: 2026-11-14
-    next_review: 2026-11-15
   balanced-binary-tree:
     reps: 4
     ease: 2.9
@@ -650,15 +639,6 @@ problems:
       grade: easy
     last_reviewed: 2026-10-29
     next_review: 2026-10-30
-  median-of-two-sorted-arrays:
-    reps: 0
-    ease: 1.96
-    interval: 1
-    history:
-    - date: 2026-10-30
-      grade: again
-    last_reviewed: 2026-10-30
-    next_review: 2026-10-31
   lru-cache:
     reps: 1
     ease: 2.6
@@ -788,15 +768,6 @@ problems:
       grade: good
     last_reviewed: 2026-11-05
     next_review: 2026-11-06
-  word-search-ii:
-    reps: 0
-    ease: 1.96
-    interval: 1
-    history:
-    - date: 2026-11-07
-      grade: again
-    last_reviewed: 2026-11-07
-    next_review: 2026-11-08
   k-closest-points-to-origin:
     reps: 1
     ease: 2.5
@@ -839,15 +810,6 @@ problems:
       grade: easy
     last_reviewed: 2026-11-16
     next_review: 2027-01-04
-  design-twitter:
-    reps: 0
-    ease: 1.96
-    interval: 1
-    history:
-    - date: 2026-11-13
-      grade: again
-    last_reviewed: 2026-11-13
-    next_review: 2026-11-14
   find-median-from-data-stream:
     reps: 1
     ease: 2.5
@@ -890,15 +852,6 @@ problems:
       grade: hard
     last_reviewed: 2026-11-20
     next_review: 2026-11-26
-  subsets-ii:
-    reps: 0
-    ease: 1.96
-    interval: 1
-    history:
-    - date: 2026-11-20
-      grade: again
-    last_reviewed: 2026-11-20
-    next_review: 2026-11-21
   combination-sum-ii:
     reps: 1
     ease: 2.36
@@ -1092,23 +1045,27 @@ problems:
     last_reviewed: 2026-12-01
     next_review: 2026-12-02
   single-number:
-    reps: 1
-    ease: 2.6
-    interval: 1
+    reps: 2
+    ease: 2.7
+    interval: 6
     history:
     - date: 2026-12-02
       grade: easy
-    last_reviewed: 2026-12-02
-    next_review: 2026-12-03
+    - date: 2026-12-03
+      grade: easy
+    last_reviewed: 2026-12-03
+    next_review: 2026-12-09
   number-of-1-bits:
-    reps: 1
-    ease: 2.6
-    interval: 1
+    reps: 2
+    ease: 2.7
+    interval: 6
     history:
     - date: 2026-12-02
       grade: easy
-    last_reviewed: 2026-12-02
-    next_review: 2026-12-03
+    - date: 2026-12-03
+      grade: easy
+    last_reviewed: 2026-12-03
+    next_review: 2026-12-09
   longest-increasing-subsequence:
     reps: 1
     ease: 2.6
@@ -1118,28 +1075,32 @@ problems:
       grade: easy
     last_reviewed: 2026-12-02
     next_review: 2026-12-03
-last_new_on: 2026-12-02
-next_forced_pool: medium_hard
+  trapping-rain-water:
+    reps: 1
+    ease: 2.36
+    interval: 1
+    history:
+    - date: 2026-12-03
+      grade: hard
+    last_reviewed: 2026-12-03
+    next_review: 2026-12-04
+last_new_on: 2026-12-03
+next_forced_pool: easy
 session:
-  date: 2026-12-02
+  date: 2026-12-03
   slots:
-    A:
-      slug: single-number
+    B:
+      slug: trapping-rain-water
       kind: new
       forced: true
-      grade: easy
-    B:
-      slug: daily-temperatures
+      grade: hard
+    A:
+      slug: single-number
       kind: review
       forced: false
       grade: easy
     C:
       slug: number-of-1-bits
-      kind: new
-      forced: false
-      grade: easy
-    D:
-      slug: longest-increasing-subsequence
-      kind: new
+      kind: review
       forced: false
       grade: easy
