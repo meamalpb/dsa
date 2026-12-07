@@ -568,14 +568,16 @@ problems:
     last_reviewed: 2026-11-24
     next_review: 2026-11-30
   generate-parentheses:
-    reps: 1
+    reps: 2
     ease: 2.5
-    interval: 1
+    interval: 6
     history:
     - date: 2026-10-28
       grade: good
-    last_reviewed: 2026-10-28
-    next_review: 2026-10-29
+    - date: 2026-12-07
+      grade: good
+    last_reviewed: 2026-12-07
+    next_review: 2026-12-13
   car-fleet:
     reps: 1
     ease: 2.6
@@ -1102,33 +1104,27 @@ problems:
       grade: good
     last_reviewed: 2026-12-03
     next_review: 2026-12-04
-last_new_on: 2026-12-03
-next_forced_pool: easy
+  counting-bits:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-07
+      grade: good
+    last_reviewed: 2026-12-07
+    next_review: 2026-12-08
+last_new_on: 2026-12-07
+next_forced_pool: medium_hard
 session:
-  date: 2026-12-03
+  date: 2026-12-07
   slots:
-    B:
-      slug: trapping-rain-water
+    A:
+      slug: counting-bits
       kind: new
       forced: true
-      grade: hard
-    A:
-      slug: single-number
-      kind: review
-      forced: false
-      grade: easy
-    C:
-      slug: number-of-1-bits
-      kind: review
-      forced: false
-      grade: easy
-    D:
-      slug: design-twitter
-      kind: new
-      forced: false
       grade: good
-    E:
-      slug: subsets-ii
-      kind: new
+    B:
+      slug: generate-parentheses
+      kind: review
       forced: false
       grade: good
