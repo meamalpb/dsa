@@ -1140,6 +1140,15 @@ problems:
       grade: hard
     last_reviewed: 2026-12-07
     next_review: 2026-12-08
+  walls-and-gates:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-07
+      grade: good
+    last_reviewed: 2026-12-07
+    next_review: 2026-12-08
 last_new_on: 2026-12-07
 next_forced_pool: medium_hard
 session:
@@ -1170,3 +1179,8 @@ session:
       kind: new
       forced: false
       grade: hard
+    F:
+      slug: walls-and-gates
+      kind: new
+      forced: false
+      grade: good
