@@ -1131,6 +1131,15 @@ problems:
       grade: easy
     last_reviewed: 2026-12-07
     next_review: 2026-12-08
+  reverse-bits:
+    reps: 1
+    ease: 2.36
+    interval: 1
+    history:
+    - date: 2026-12-07
+      grade: hard
+    last_reviewed: 2026-12-07
+    next_review: 2026-12-08
 last_new_on: 2026-12-07
 next_forced_pool: medium_hard
 session:
@@ -1160,4 +1169,4 @@ session:
       slug: reverse-bits
       kind: new
       forced: false
-      grade:
+      grade: hard
