@@ -1113,6 +1113,15 @@ problems:
       grade: good
     last_reviewed: 2026-12-07
     next_review: 2026-12-08
+  surrounded-regions:
+    reps: 1
+    ease: 2.5
+    interval: 1
+    history:
+    - date: 2026-12-07
+      grade: good
+    last_reviewed: 2026-12-07
+    next_review: 2026-12-08
 last_new_on: 2026-12-07
 next_forced_pool: medium_hard
 session:
@@ -1126,5 +1135,10 @@ session:
     B:
       slug: generate-parentheses
       kind: review
+      forced: false
+      grade: good
+    D:
+      slug: surrounded-regions
+      kind: new
       forced: false
       grade: good
